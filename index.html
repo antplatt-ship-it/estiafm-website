@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Estia FM: maintenance systems, set up properly</title>
+<meta name="claude:search" content="A one-page company website for Estia FM, a facilities management consultancy that sets up maintenance systems and moves data off old ones. Sections cover services, how the team works, a large tile linking to the Estia CAFM software, the team and contact details. Green and white, with photo placeholders.">
+
+<meta name="description" content="Estia FM helps facilities teams set up maintenance systems, move off old ones without losing a thing, and get their people using them. We also make Estia CAFM.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#0e1f1c;font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:#0d6b5c}a:hover{color:#094d42}
+h1,h2,h3{font-family:Archivo,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:21px;font-weight:700}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.muted{color:#3b4a46}
+.kicker{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0d6b5c}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px}
+.btn-main{background:#0d6b5c;color:#fff}.btn-main:hover{background:#094d42;color:#fff}
+.btn-line{border:1.5px solid #0d6b5c;color:#0d6b5c}.btn-line:hover{background:#e6f2ee}
+.ph{display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(135deg,#e6f2ee 0 14px,#f1f5f3 14px 28px);border:1.5px dashed #9fb8b1;border-radius:16px;color:#3b4a46;font-size:14px;padding:16px}
+.todo{background:#fff3dc;border-radius:4px;padding:0 4px}
+
+/* header */
+header{border-bottom:1px solid #e3ebe8}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.mark{display:grid;place-items:center;width:40px;height:40px;border-radius:9px;background:#0f2925;color:#7fd3c0;font:800 18px Archivo,sans-serif}
+.brand b{font:700 20px Archivo,sans-serif}
+nav{display:flex;gap:24px;align-items:center;font-size:15px}
+nav a{color:#3b4a46;text-decoration:none}nav a:hover{color:#0d6b5c}
+@media(max-width:760px){nav .hide{display:none}}
+
+/* hero */
+.hero{padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,56px);font-weight:800;letter-spacing:-.015em;margin:14px 0 20px}
+.hero .lead{font-size:19px;color:#3b4a46;max-width:560px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .ph{aspect-ratio:4/3.4}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:44px}}
+
+section{padding:76px 0}
+.alt{background:#f1f5f3}
+.intro{max-width:700px;margin-bottom:40px}
+.intro p{margin-top:14px;font-size:18px}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:#fff;border:1px solid #dce6e2;border-radius:16px;padding:28px}
+.card .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#e6f2ee;color:#0d6b5c;font:700 15px Archivo,sans-serif;margin-bottom:16px}
+.card p{margin-top:10px;color:#3b4a46}
+.card ul{margin:14px 0 0;padding-left:20px;color:#3b4a46;font-size:15.5px}
+.card li{margin:4px 0}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+
+/* approach */
+.ways{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.ways h3{font-size:18px;margin-bottom:8px}
+.ways p{color:#3b4a46;font-size:15.5px}
+@media(max-width:900px){.ways{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.ways{grid-template-columns:1fr}}
+
+/* product tile */
+.tile{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:#0f2925;color:#fff;border-radius:22px;padding:52px;text-decoration:none}
+.tile:hover{color:#fff;background:#12302b}
+.tile .kicker{color:#7fd3c0}
+.tile h2{font-size:clamp(32px,4vw,48px);margin:12px 0 16px}
+.tile p{color:#c9dbd6;font-size:18px}
+.tile ul{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px;color:#c9dbd6;font-size:16px}
+.tile li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#7fd3c0;margin-right:12px;vertical-align:middle}
+.tile .go{display:inline-block;margin-top:28px;background:#7fd3c0;color:#0f2925;font-weight:700;padding:13px 22px;border-radius:10px}
+.screen{background:#24423c;border-radius:14px;padding:18px;display:grid;gap:10px}
+.screen .row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#0f2925;border-radius:9px;padding:12px 14px;font-size:14px;color:#c9dbd6}
+.screen .bar{height:7px;border-radius:4px;background:#1b3a34;margin-top:7px;overflow:hidden}
+.screen .bar i{display:block;height:100%;background:#7fd3c0;border-radius:4px}
+.screen .ok{color:#7fd3c0;font-weight:600;font-size:13px}
+.screen .due{color:#f0b35a;font-weight:600;font-size:13px}
+@media(max-width:860px){.tile{grid-template-columns:1fr;padding:34px}}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.person .ph{aspect-ratio:1/1;margin-bottom:16px}
+.person p{color:#3b4a46;font-size:15.5px;margin-top:6px}
+.person .role{color:#0d6b5c;font-weight:600;font-size:15px;margin-top:4px}
+@media(max-width:860px){.people{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.people{grid-template-columns:1fr}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;border:1px solid #dce6e2;border-radius:20px;padding:44px}
+.contact p{margin-top:12px;font-size:18px;color:#3b4a46;max-width:620px}
+.contact .mail{font:700 clamp(20px,2.4vw,26px) Archivo,sans-serif;text-decoration:none}
+@media(max-width:760px){.contact{grid-template-columns:1fr;padding:30px}}
+
+footer{background:#0f2925;color:#9fb8b1;font-size:14.5px;padding:44px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:#c9dbd6}
+footer b{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Estia FM, home"><span class="mark" aria-hidden="true">FM</span><b>Estia FM</b></a>
+    <nav aria-label="Main">
+      <a class="hide" href="#help">How we help</a>
+      <a class="hide" href="#estia">Estia CAFM</a>
+      <a class="hide" href="#people">Our people</a>
+      <a class="btn btn-main" href="#contact" style="padding:9px 16px;font-size:15px">Talk to us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Facilities systems, done properly</span>
+      <h1>People who've run buildings, helping you run yours.</h1>
+      <p class="lead">We're a small team who have spent 25 years looking after buildings and the systems behind them. We set up maintenance systems around the way your team really works, move you off old ones without losing a thing, and stay with you until it's working.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#contact">Tell us what you need</a>
+        <a class="btn btn-line" href="#help">How we help</a>
+      </div>
+    </div>
+    <div class="ph" role="img" aria-label="Photo to come">Photo to come:<br>the team on site with an engineer, or in a plant room</div>
+  </div>
+</section>
+
+<section id="help" class="alt">
+  <div class="wrap">
+    <div class="intro">
+      <span class="kicker">How we help</span>
+      <h2 style="margin-top:12px">Getting the system right is mostly about people and data</h2>
+      <p class="muted">Software is the easy part. What makes it work is knowing your buildings, getting your data across cleanly, and making sure your planners, helpdesk and engineers trust what's in front of them.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="n">1</span>
+        <h3>Setting up a system that fits</h3>
+        <p>We start with how your team works today, then set the system up around it.</p>
+        <ul>
+          <li>Sites, buildings and locations laid out the way people know them</li>
+          <li>Asset registers and planned maintenance schedules</li>
+          <li>Response times, cover, rotas and who gets which jobs</li>
+          <li>Safety checks, compliance and contractor documents</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="n">2</span>
+        <h3>Moving off your old system</h3>
+        <p>Leaving a system you've used for years is the part people worry about most. We've done it, and we know where it goes wrong.</p>
+        <ul>
+          <li>Assets, schedules, job history and contractor records carried across</li>
+          <li>Duplicates and gaps found and cleaned up on the way</li>
+          <li>Planned maintenance kept on its existing dates</li>
+          <li>Old and new run side by side until the numbers match</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="n">3</span>
+        <h3>Training and go-live</h3>
+        <p>Nothing is live until your people are confident using it.</p>
+        <ul>
+          <li>Training for planners, helpdesk, managers and engineers</li>
+          <li>On site and on the phone, in plain English</li>
+          <li>With you through the first weeks, fixing what comes up</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="n">4</span>
+        <h3>A fresh look at what you have</h3>
+        <p>Not every system needs replacing. Sometimes it needs a proper look.</p>
+        <ul>
+          <li>Asset surveys and tidying up registers</li>
+          <li>Reviewing planned maintenance against what's really needed</li>
+          <li>Checking compliance records are complete and up to date</li>
+          <li>Reports that show your contract's true performance</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="intro">
+      <span class="kicker">How we work</span>
+      <h2 style="margin-top:12px">What you can expect from us</h2>
+    </div>
+    <div class="ways">
+      <div>
+        <h3>We've done the job</h3>
+        <p>We've run maintenance contracts, planned engineers' weeks and answered to clients. We know what a Monday morning looks like.</p>
+      </div>
+      <div>
+        <h3>Plain English</h3>
+        <p>No jargon and no surprises. You'll always know what we're doing, why, and what happens next.</p>
+      </div>
+      <div>
+        <h3>Your data stays yours</h3>
+        <p>Whatever system you end up with, you should always be able to take your data out of it. We set things up so you can.</p>
+      </div>
+      <div>
+        <h3>Straight answers</h3>
+        <p>If something won't work for you, we'll say so early, even when it means recommending something we don't make.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="estia" class="alt">
+  <div class="wrap">
+    <a class="tile" href="https://estiacafm.com">
+      <div>
+        <span class="kicker">Our software</span>
+        <h2>Estia CAFM</h2>
+        <p>Our own CAFM platform, built from what we've learned running buildings. The same team that builds it will set it up with you.</p>
+        <ul>
+          <li>Every engineer's week of planned maintenance, worked out for you</li>
+          <li>An engineer app that keeps working in plant rooms and basements</li>
+          <li>Statutory compliance shown site by site</li>
+          <li>Reactive jobs, contractors, assets and reports in one place</li>
+        </ul>
+        <span class="go">Visit estiacafm.com &rarr;</span>
+      </div>
+      <div class="screen" aria-hidden="true">
+        <div class="row"><div>Gas safety<div class="bar"><i style="width:100%"></i></div></div><span class="ok">In date</span></div>
+        <div class="row"><div>Fire alarm service<div class="bar"><i style="width:92%"></i></div></div><span class="ok">In date</span></div>
+        <div class="row"><div>Legionella risk assessment<div class="bar"><i style="width:74%"></i></div></div><span class="due">Due soon</span></div>
+        <div class="row"><div>EICR<div class="bar"><i style="width:100%"></i></div></div><span class="ok">In date</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section id="people">
+  <div class="wrap">
+    <div class="intro">
+      <span class="kicker">Our people</span>
+      <h2 style="margin-top:12px">The people you'll work with</h2>
+      <p class="muted">You'll deal with the same few people from the first conversation to go-live and beyond. No hand-offs to someone who's never met you.</p>
+    </div>
+    <div class="people">
+      <div class="person">
+        <div class="ph" role="img" aria-label="Photo to come">Photo to come</div>
+        <h3><span class="todo">[Name]</span></h3>
+        <div class="role"><span class="todo">[Role]</span></div>
+        <p><span class="todo">[Two or three lines: background, what they'll do for you]</span></p>
+      </div>
+      <div class="person">
+        <div class="ph" role="img" aria-label="Photo to come">Photo to come</div>
+        <h3><span class="todo">[Name]</span></h3>
+        <div class="role"><span class="todo">[Role]</span></div>
+        <p><span class="todo">[Two or three lines: background, what they'll do for you]</span></p>
+      </div>
+      <div class="person">
+        <div class="ph" role="img" aria-label="Photo to come">Photo to come</div>
+        <h3><span class="todo">[Name]</span></h3>
+        <div class="role"><span class="todo">[Role]</span></div>
+        <p><span class="todo">[Two or three lines: background, what they'll do for you]</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Tell us about your buildings</h2>
+        <p>Whether you're choosing a new system, dreading a migration or just want a second opinion, we're happy to talk it through. No hard sell.</p>
+      </div>
+      <a class="mail" href="mailto:enquiries@estiafm.com">enquiries@estiafm.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Estia FM Ltd</b><br>
+      Registered in England and Wales, company number <span class="todo" style="color:#0e1f1c">[number]</span><br>
+      Registered office: <span class="todo" style="color:#0e1f1c">[registered address]</span>
+    </div>
+    <div style="max-width:420px">
+      We use what you send us only to reply to you. This site sets no cookies and doesn't track you.<br>
+      <a href="mailto:enquiries@estiafm.com">enquiries@estiafm.com</a> &middot; <a href="https://estiacafm.com">estiacafm.com</a><br>
+      &copy; 2026 Estia FM Ltd
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
